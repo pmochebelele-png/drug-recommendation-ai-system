@@ -1,0 +1,21 @@
+{
+    "text_columns": [
+        "drugName",
+        "review"
+    ],
+    "numeric_columns": [
+        "rating",
+        "usefulCount",
+        "review_year",
+        "review_month",
+        "review_day"
+    ],
+    "original_date_column": "date",
+    "target_column": "condition",
+    "tfidf_max_features": 5000,
+    "classes": [
+        "Depression",
+        "Diabetes, Type 2",
+        "High Blood Pressure"
+    ]
+}

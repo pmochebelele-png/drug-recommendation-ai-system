@@ -1,0 +1,47 @@
+DRUG RECOMMENDATION SYSTEM MODEL RESULTS
+============================================================
+
+FEATURES USED:
+- Text: drugName + review
+- Numeric: rating + usefulCount + review_year + review_month + review_day
+- Target: condition
+
+Decision Tree Accuracy:
+0.9713158838293295
+
+Decision Tree Confusion Matrix:
+[[1784    7   23]
+ [  17  492    2]
+ [  28    3  433]]
+
+Decision Tree Classification Report:
+                     precision    recall  f1-score   support
+
+         Depression       0.98      0.98      0.98      1814
+   Diabetes, Type 2       0.98      0.96      0.97       511
+High Blood Pressure       0.95      0.93      0.94       464
+
+           accuracy                           0.97      2789
+          macro avg       0.97      0.96      0.96      2789
+       weighted avg       0.97      0.97      0.97      2789
+
+
+Random Forest Accuracy:
+0.9662961634994621
+
+Random Forest Confusion Matrix:
+[[1794    5   15]
+ [  22  487    2]
+ [  50    0  414]]
+
+Random Forest Classification Report:
+                     precision    recall  f1-score   support
+
+         Depression       0.96      0.99      0.97      1814
+   Diabetes, Type 2       0.99      0.95      0.97       511
+High Blood Pressure       0.96      0.89      0.93       464
+
+           accuracy                           0.97      2789
+          macro avg       0.97      0.94      0.96      2789
+       weighted avg       0.97      0.97      0.97      2789
+
