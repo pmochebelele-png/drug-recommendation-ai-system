@@ -3,6 +3,8 @@ frontend/dist/
 frontend/.vite/
 backend/.venv/
 venv1/
+frontend.zip
+backend/data/raw/
 __pycache__/
 *.pyc
 *.pyo
